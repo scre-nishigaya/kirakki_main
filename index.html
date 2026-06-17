@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マイアプリ ポータル</title>
+    <style>
+        /* 全体のリセットと基本設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            /* 画面全体の背景を優しいクリーム色（薄い黄色）に設定 */
+            background-color: #fffbeb; 
+            color: #4a3e3d; /* 文字色も少し温かみのあるブラウン寄りに */
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* 導入画像エリア */
+        .header-image-container {
+            width: 100%;
+            overflow: hidden;
+        }
+        .header-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* メインコンテンツ（ボタンエリア） */
+        .main-content {
+            flex: 1;
+            padding: 40px 20px;
+            max-width: 500px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* ボタン同士の隙間 */
+        }
+
+        /* ボタンの共通スタイル */
+        .app-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 65px; /* 指でタップしやすい高さ */
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            box-shadow: 0 4px 6px rgba(160, 140, 100, 0.2);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        /* タップしたときの動き */
+        .app-button:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 3px rgba(160, 140, 100, 0.2);
+        }
+
+        /* 各ボタンの個別の色（ご指定のカラー） */
+        .btn-ar {
+            background-color: #7cd127; /* 明るい黄緑 */
+        }
+        .btn-puzzle {
+            background-color: #ff9800; /* 楽しいオレンジ */
+        }
+
+        /* ボタンの中のアイコンスペース */
+        .btn-icon {
+            margin-right: 10px;
+            font-size: 22px;
+        }
+
+        /* フッター（店舗案内＆リンクエリア） */
+        .footer {
+            /* 全体のクリーム色より少しだけ明るい白ベースのベージュ */
+            background-color: rgba(255, 255, 255, 0.6); 
+            border-top: 1px solid #f3eed8;
+            padding: 30px 20px;
+            text-align: center;
+            margin-top: auto;
+        }
+        .footer-message {
+            font-size: 15px;
+            font-weight: bold;
+            color: #6b5c54;
+            margin-bottom: 20px;
+        }
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .footer-link {
+            display: block;
+            padding: 12px;
+            background-color: #ffffff; /* 白色のすっきりしたボタン */
+            color: #1a73e8;
+            text-decoration: none;
+            font-size: 14px;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: background-color 0.2s;
+        }
+        .footer-link:active {
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-image-container">
+        <img src="intro-image.png" alt="導入画像" class="header-image">
+    </div>
+
+    <main class="main-content">
+        <a href="https://scre-nishigaya.github.io/kirakki_photo5/" class="app-button btn-ar">
+            <span class="btn-icon">📷</span> ARカメラを開く
+        </a>
+        <a href="https://scre-nishigaya.github.io/puzzle_5/" class="app-button btn-puzzle">
+            <span class="btn-icon">🧩</span> パズルで遊ぶ
+        </a>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-message">お近くの店舗へぜひ遊びにきてね！</p>
+        <div class="footer-links">
+            <a href="https://toyota-unitedshizuoka.co.jp/" target="_blank" rel="noopener" class="footer-link">
+                🚗 トヨタユナイテッド静岡 公式サイト
+            </a>
+            <a href="https://toyota-unitedshizuoka.co.jp/skip" target="_blank" rel="noopener" class="footer-link">
+                🌟 ユナイテッドキッズクラブSKIP!
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
